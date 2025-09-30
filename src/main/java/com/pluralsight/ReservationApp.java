@@ -24,7 +24,6 @@ public class ReservationApp {
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("MM/dd/yyyy");
         LocalDate updatedDate = LocalDate.parse(date, formatter);
 
-
         String numberTickets = "ticket";
         if (tickets > 1){
             numberTickets = "tickets";
